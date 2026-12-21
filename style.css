@@ -150,3 +150,20 @@ dialog::backdrop {
     border: 2px solid #b9b4f0;
     border-radius: 10px;
 }
+
+.snow {
+    position: fixed;
+    color: white;
+    pointer-events: none;
+    top: -10px;
+    animation-timing-function: linear;
+    z-index: -1;
+    animation-name: fall;
+    animation-iteration-count: infinite;
+}
+
+@keyframes fall {
+    to{
+        transform: translateY(105vh) translateX(40px);
+    }
+}

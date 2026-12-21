@@ -108,3 +108,13 @@ closeButton.addEventListener("click", function () {
     readBox.close();
 });
 
+for (let i = 0; i < 60; i++) {
+    const flake = document.createElement("div");
+    flake.className = "snow";
+    flake.textContent = "❄"
+    flake.style.left = Math.random() * 100 + "vh";
+    flake.style.fontSize = Math.random() * 15 + "px"
+    flake.style.animationDelay = Math.random() *10 + "s"
+    flake.style.animationDuration = Math.random() * 10 + 5 + "s";
+    document.body.appendChild(flake)
+}
